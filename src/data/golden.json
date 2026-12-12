@@ -4115,7 +4115,9 @@
     "accept": [
       "Tarecgosa",
       "Blue Whelp",
-      "Vaelastrasz"
+      "Vaelastrasz",
+      "Kalecgos",
+      "Razorgore"
     ],
     "reject": [
       "Sellemental",
@@ -6538,7 +6540,8 @@
   "burger-chain": {
     "accept": [
       "The Works",
-      "Burger Priest"
+      "Burger Priest",
+      "Mcdonald"
     ]
   },
   "hockey-slang": {
@@ -6546,6 +6549,12 @@
       "Celly",
       "Bender",
       "Tilly"
+    ],
+    "reject": [
+      "tripping",
+      "slashing",
+      "game misconduct",
+      "cross-checking"
     ]
   },
   "wendys-menu": {
@@ -6723,6 +6732,11 @@
     "reject": [
       "Alex",
       "Discord"
+    ]
+  },
+  "country-south-america": {
+    "accept": [
+      "Columbia"
     ]
   }
 }
