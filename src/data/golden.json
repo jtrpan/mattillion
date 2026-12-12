@@ -6711,5 +6711,18 @@
       "Gandalf",
       "Drizzt"
     ]
+  },
+  "discord-name": {
+    "accept": [
+      "SwolePtrl",
+      "the person",
+      "deleted user",
+      "ProfPancakess",
+      "avrae"
+    ],
+    "reject": [
+      "Alex",
+      "Discord"
+    ]
   }
 }
