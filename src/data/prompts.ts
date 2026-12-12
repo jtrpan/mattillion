@@ -11211,6 +11211,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Flames (Atlanta years count).",
     sources: ["NHL stats API (api.nhle.com): every Flames player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "FLAMES_PLAYERS",
+    listAliases: { "Iggy": "Jarome Iginla", "Kipper": "Miikka Kiprusoff", "Johnny Hockey": "Johnny Gaudreau", "Gio": "Mark Giordano", "Chucky": "Matthew Tkachuk" },
     answers: [
       { text: "Jarome Iginla", aliases: ["Iginla", "Iggy"], tier: "plankton", points: 10 },
       { text: "Theoren Fleury", aliases: ["Fleury", "Theo Fleury"], tier: "plankton", points: 10 },
@@ -11687,6 +11688,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Bruins.",
     sources: ["NHL stats API (api.nhle.com): every Bruins player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "BRUINS_PLAYERS",
+    listAliases: { "Marchy": "Brad Marchand", "Pasta": "David Pastrnak", "Looch": "Milan Lucic", "Bergy": "Patrice Bergeron", "Z": "Zdeno Chara" },
     answers: [
       { text: "Bobby Orr", aliases: ["Orr"], tier: "plankton", points: 10 },
       { text: "Patrice Bergeron", aliases: ["Bergeron", "Bergy"], tier: "plankton", points: 10 },
@@ -11705,6 +11707,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Pens.",
     sources: ["NHL stats API (api.nhle.com): every Penguins player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "PENGUINS_PLAYERS",
+    listAliases: { "Tanger": "Kris Letang", "Flower": "Marc-Andre Fleury", "MAF": "Marc-Andre Fleury", "Geno": "Evgeni Malkin", "Sid": "Sidney Crosby", "Super Mario": "Mario Lemieux" },
     answers: [
       { text: "Sidney Crosby", aliases: ["Crosby", "Sid", "Sid the Kid"], tier: "plankton", points: 10 },
       { text: "Mario Lemieux", aliases: ["Lemieux", "Super Mario"], tier: "plankton", points: 10 },
@@ -11723,6 +11726,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Rangers.",
     sources: ["NHL stats API (api.nhle.com): every Rangers player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "RANGERS_PLAYERS",
+    listAliases: { "King Henrik": "Henrik Lundqvist", "Hank": "Henrik Lundqvist", "Shesty": "Igor Shesterkin", "Breadman": "Artemi Panarin", "Bread Man": "Artemi Panarin", "Zibby": "Mika Zibanejad" },
     answers: [
       { text: "Henrik Lundqvist", aliases: ["Lundqvist", "King Henrik"], tier: "plankton", points: 10 },
       { text: "Mark Messier", aliases: ["Messier"], tier: "plankton", points: 10 },
@@ -11741,6 +11745,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Hawks.",
     sources: ["NHL stats API (api.nhle.com): every Blackhawks player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "BLACKHAWKS_PLAYERS",
+    listAliases: { "Tazer": "Jonathan Toews", "Captain Serious": "Jonathan Toews", "Kaner": "Patrick Kane", "Big Buff": "Dustin Byfuglien", "The Golden Jet": "Bobby Hull" },
     answers: [
       { text: "Patrick Kane", aliases: ["Kane", "Kaner"], tier: "plankton", points: 10 },
       { text: "Jonathan Toews", aliases: ["Toews", "Captain Serious"], tier: "plankton", points: 10 },
@@ -12165,6 +12170,7 @@ export const PROMPTS: Prompt[] = [
     rules: "The NHL stats API counts the old Jets, the Thrashers and the new Jets as this team.",
     sources: ["NHL stats API (api.nhle.com): every Jets/Thrashers player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "JETS_PLAYERS",
+    listAliases: { "Big Buff": "Dustin Byfuglien", "Buff": "Dustin Byfuglien", "Helle": "Connor Hellebuyck", "Scheif": "Mark Scheifele", "The Finnish Flash": "Teemu Selanne" },
     answers: [
       { text: "Teemu Selänne", aliases: ["Selanne", "Teemu Selanne", "The Finnish Flash"], tier: "plankton", points: 10 },
       { text: "Dale Hawerchuk", aliases: ["Hawerchuk", "Ducky"], tier: "plankton", points: 10 },
@@ -12183,6 +12189,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Caps.",
     sources: ["NHL stats API (api.nhle.com): every Capitals player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "CAPITALS_PLAYERS",
+    listAliases: { "Backy": "Nicklas Backstrom", "Kuzy": "Evgeny Kuznetsov", "Olaf Kolzig": "Olie Kolzig", "Osh": "T.J. Oshie", "Willy": "Tom Wilson" },
     answers: [
       { text: "Alexander Ovechkin", aliases: ["Ovechkin", "Ovi", "Alex Ovechkin"], tier: "plankton", points: 10 },
       { text: "Nicklas Bäckström", aliases: ["Backstrom", "Nicklas Backstrom"], tier: "plankton", points: 10 },
@@ -12237,6 +12244,7 @@ export const PROMPTS: Prompt[] = [
     hint: "Anyone who played for the Bolts.",
     sources: ["NHL stats API (api.nhle.com): every Lightning player, by games for the team, retrieved 2026-12-12"],
     alsoValid: "LIGHTNING_PLAYERS",
+    listAliases: { "Stammer": "Steven Stamkos", "Kuch": "Nikita Kucherov", "Vasy": "Andrei Vasilevskiy", "Marty St. Louis": "Martin St. Louis", "Vinny": "Vincent Lecavalier" },
     answers: [
       { text: "Steven Stamkos", aliases: ["Stamkos", "Stammer"], tier: "plankton", points: 10 },
       { text: "Nikita Kucherov", aliases: ["Kucherov", "Kuch"], tier: "plankton", points: 10 },
