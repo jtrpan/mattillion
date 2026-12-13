@@ -9372,7 +9372,7 @@ export const PROMPTS: Prompt[] = [
     category: "Food",
     prompt: "Name a cheese",
     hint: "Any kind of cheese.",
-    sources: ["Wikidata (query.wikidata.org): cheeses, ranked by sitelinks, retrieved 2026-12-12"],
+    sources: ["Wikidata (query.wikidata.org): all labeled cheese instances/subclasses at any depth, retrieved 2026-12-13"],
     alsoValid: "CHEESES",
     nouns: true,
     answers: [
