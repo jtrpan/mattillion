@@ -7210,5 +7210,27 @@
       "Switzerland",
       "Latvia"
     ]
+  },
+  "nba-mvp": {
+    "accept": [
+      "lebron",
+      "jordan",
+      "steph curry",
+      "jokic",
+      "sga",
+      "steve nash",
+      "kobe",
+      "shaq",
+      "giannis",
+      "kareem",
+      "mcadoo",
+      "dr j"
+    ],
+    "reject": [
+      "Kawhi Leonard",
+      "Luka Doncic",
+      "Anthony Davis",
+      "Vince Carter"
+    ]
   }
 }
