@@ -6856,5 +6856,56 @@
       "Zhentarim",
       "Red Wizards"
     ]
+  },
+  "berke-roast": {
+    "accept": [
+      "berke time",
+      "late",
+      "berke takes",
+      "dead game",
+      "asleep",
+      "copper",
+      "lifeline",
+      "googler",
+      "mustache",
+      "hacker"
+    ],
+    "reject": [
+      "Being short",
+      "Gluten"
+    ]
+  },
+  "alex-drug-bust": {
+    "accept": [
+      "coke",
+      "weed",
+      "phones",
+      "drone",
+      "percs",
+      "pellet gun",
+      "bb gun"
+    ],
+    "reject": [
+      "cash",
+      "meth",
+      "Heroin"
+    ]
+  },
+  "alex-nickname": {
+    "accept": [
+      "swole patrol",
+      "officer alex",
+      "klungo",
+      "fat alex",
+      "sens tsar",
+      "batman",
+      "tachanka",
+      "pumpkin head"
+    ],
+    "reject": [
+      "Coakley",
+      "Pinto",
+      "Baker"
+    ]
   }
 }
