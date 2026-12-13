@@ -7101,5 +7101,27 @@
       "Bind",
       "Summoner's Rift"
     ]
+  },
+  "nhl-gm": {
+    "accept": [
+      "staios",
+      "zito",
+      "sakic",
+      "dubas",
+      "chayka",
+      "drury",
+      "kent hughes",
+      "bowman",
+      "horcoff",
+      "sunny mehta",
+      "kekalainen",
+      "briere"
+    ],
+    "reject": [
+      "Dorion",
+      "Yzerman",
+      "Lou Lamoriello",
+      "Brian Burke"
+    ]
   }
 }
