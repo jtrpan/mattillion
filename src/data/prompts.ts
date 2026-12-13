@@ -4153,7 +4153,9 @@ export const PROMPTS: Prompt[] = [
     category: "Valorant",
     prompt: "Name a Valorant agent",
     hint: "Any role.",
-    sources: ["VALORANT wiki Agent Table (29) + Hush (Oct 2026) + scrapped agents, Dec 2026"],
+    sources: ["valorant-api.com /v1/agents?isPlayableCharacter=true + hand-verified scrapped agents"],
+    alsoValid: "VALORANT_AGENTS",
+    headByHand: true,
     answers: [
       { text: "Jett", tier: "plankton", points: 10 },
       { text: "Reyna", tier: "plankton", points: 10 },
@@ -5643,7 +5645,9 @@ export const PROMPTS: Prompt[] = [
     category: "Valorant",
     prompt: "Name a Valorant map",
     hint: "Normal maps or Team Deathmatch maps.",
-    sources: ["valorant-api.com /v1/maps (Range, Basic Training and Skirmish maps excluded), Dec 2026"],
+    sources: ["valorant-api.com /v1/maps (Range, Basic Training and Skirmish maps excluded)"],
+    alsoValid: "VALORANT_MAPS",
+    headByHand: true,
     answers: [
       { text: "Ascent", tier: "plankton", points: 10 },
       { text: "Bind", tier: "plankton", points: 10 },
@@ -5672,7 +5676,9 @@ export const PROMPTS: Prompt[] = [
     category: "Valorant",
     prompt: "Name a Valorant gun",
     hint: "Anything you can buy.",
-    sources: ["valorant-api.com /v1/weapons (20 guns + shop costs; Melee excluded), Dec 2026"],
+    sources: ["valorant-api.com /v1/weapons (buyable firearms with weaponStats; Melee excluded)"],
+    alsoValid: "VALORANT_GUNS",
+    headByHand: true,
     answers: [
       { text: "Vandal", tier: "plankton", points: 10 },
       { text: "Phantom", tier: "plankton", points: 10 },
@@ -5703,7 +5709,9 @@ export const PROMPTS: Prompt[] = [
     category: "Valorant",
     prompt: "Name a Valorant agent's ultimate",
     hint: "The ult's name, not the agent.",
-    sources: ["valorant-api.com /v1/agents?isPlayableCharacter=true, slot \"Ultimate\" for all 30 agents, Dec 2026"],
+    sources: ["valorant-api.com /v1/agents?isPlayableCharacter=true, slot \"Ultimate\" for every playable agent"],
+    alsoValid: "VALORANT_ULTIMATES",
+    headByHand: true,
     answers: [
       { text: "Blade Storm", aliases: ["Bladestorm"], tier: "plankton", points: 10, note: "Blade Storm. Jett's knives. Empty netter." },
       { text: "Showstopper", aliases: ["Show Stopper"], tier: "plankton", points: 10 },
