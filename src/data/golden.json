@@ -3684,10 +3684,11 @@
       "Machamp",
       "Lucario",
       "Sirfetchd",
-      "Hitmonlee"
+      "Hitmonlee",
+      "Farfetch'd",
+      "Galarian Farfetch'd"
     ],
     "reject": [
-      "Farfetch'd",
       "Pikachu"
     ]
   },
@@ -3708,7 +3709,14 @@
       "Umbreon",
       "Absol",
       "Spiritomb",
-      "Tyranitar"
+      "Tyranitar",
+      "Alolan Rattata",
+      "Raticate",
+      "Galarian Moltres",
+      "Hoopa",
+      "Hisuian Samurott",
+      "Kingambit",
+      "Mabosstiff"
     ],
     "reject": [
       "Espeon",
