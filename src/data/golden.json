@@ -1625,7 +1625,8 @@
       "Hyun-jin Ryu",
       "Cavan Biggio",
       "Jose Bautsita",
-      "Roy Haladay"
+      "Roy Haladay",
+      "A. J. Burnett"
     ],
     "reject": [
       "Dante Bichette",
@@ -3317,7 +3318,8 @@
       "KT-4",
       "Li'l Arnie",
       "Ragnarok DG-4",
-      "Wrath of the Ancients"
+      "Wrath of the Ancients",
+      "CRBR-S"
     ],
     "reject": [
       "D.I.E. Machine",
@@ -5486,7 +5488,9 @@
       "uh oh",
       "run for the hills",
       "Housewife",
-      "tit for tat"
+      "tit for tat",
+      "10:35",
+      "What I Want"
     ],
     "reject": [
       "Espresso",
@@ -5892,7 +5896,8 @@
       "jim carey",
       "gary smith",
       "ken dryden",
-      "tim thomas"
+      "tim thomas",
+      "Olaf Kolzig"
     ],
     "reject": [
       "Craig Anderson",
@@ -15600,6 +15605,16 @@
     "accept": [
       "Toronto St Pats",
       "Mighty Ducks of Anaheim"
+    ]
+  },
+  "twice-single": {
+    "accept": [
+      "Mamushi"
+    ]
+  },
+  "mk-item": {
+    "accept": [
+      "Gold Shell"
     ]
   }
 }
