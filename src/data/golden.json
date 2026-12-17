@@ -2325,7 +2325,11 @@
       "escort",
       "Flashpoitn",
       "Elimnation",
-      "free for all"
+      "free for all",
+      "Mystery Heroes",
+      "Quick Play",
+      "Competitive",
+      "Stadium"
     ],
     "reject": [
       "Hanamura",
@@ -2340,10 +2344,6 @@
       "James",
       "table",
       "qpzmx",
-      "Mystery Heroes",
-      "Quick Play",
-      "Competitive",
-      "Stadium",
       "Practice Range"
     ]
   },
@@ -4189,7 +4189,10 @@
       "Warzone",
       "CoD 4",
       "Big Red One",
-      "World at War"
+      "World at War",
+      "Call of Duty",
+      "CoD 1",
+      "Call of Duty: Black Ops II"
     ],
     "reject": [
       "Battlefield",
@@ -4536,7 +4539,8 @@
       "Majora's Mask",
       "Wind Waker",
       "Minish Cap",
-      "Faces of Evil"
+      "Faces of Evil",
+      "Link's Crossbow Training"
     ],
     "reject": [
       "Smash",
